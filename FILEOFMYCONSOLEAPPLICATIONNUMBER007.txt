@@ -1,0 +1,6 @@
+
+Hello Administrator Mr.Younish Gautam,The first number is:1
+Hello Administrator Mr.Younish Gautam,The second number is:2
+Hello Administrator Mr.Younish Gatuam,The third number is:3
+Hello Administrator Mr.Younish Gautam,The greatest number among three numbers is:3
+Hello Administrator Mr.Younish Gautam,The smallest number among three numbers is:1

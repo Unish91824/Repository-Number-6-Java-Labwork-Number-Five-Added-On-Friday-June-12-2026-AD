@@ -1,0 +1,4 @@
+
+Hello Administrator Mr.Younish Gautam,The first number is:821
+Hello Administrator Mr.Younish Gautam,The length of the entered number is:3
+Hello Administrator Mr.Younish Gautam,The reverse of the entered number is:128
